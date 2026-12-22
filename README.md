@@ -10,6 +10,8 @@ On a computer, you need [git](https://git-scm.com) installed, to keep your writi
 
 On an iPhone or iPad, [Working Copy](https://workingcopy.app) does the same job, and [Obsidian's own help](https://help.obsidian.md/sync-notes) says how to set it up. The app is free to download, and sending your changes back needs a paid unlock.
 
+On Android, [GitSync](https://github.com/ViscousPot/GitSync) does the same job, and is free for one repository.
+
 ## Plugins we recommend
 
 There are none on the list yet. Each one we add will be here, and in **Settings → Centered**, which shows the ones you have.
