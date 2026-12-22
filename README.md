@@ -4,6 +4,10 @@ Writing and publishing from Obsidian takes more than one plugin, and finding out
 
 It is not in the community plugins yet.
 
+## What you need
+
+On a computer, you need [git](https://git-scm.com) installed, to keep your writing in step with your private repository. It is a program of its own, not an Obsidian plugin.
+
 ## Plugins we recommend
 
 There are none on the list yet. Each one we add will be here, and in **Settings → Centered**, which shows the ones you have.
