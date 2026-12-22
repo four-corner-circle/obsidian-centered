@@ -1,11 +1,15 @@
 # For anyone changing this plugin, and their assistant
 
 - Keep it small, and keep these pages short.
-- The list is in `recommended.json`. The README shows the same one. The plugins
-  on it are the ones Centered's own Obsidian skill knows how to work with.
+- The list is in `plugins.json`. The README shows the same one. The plugins on
+  it are the ones Centered's own Obsidian skill knows how to work with.
+- A plugin is `required` only when Centered cannot be used in Obsidian without
+  it. That section shows by itself once something is in it.
+- What to set in another plugin is kept to the few things that matter, in the
+  words that plugin uses. Everything else is in its own pages: link to them.
 - Say nothing about AI outside this page: not in the README, the settings page,
   the comments in the code or the notes of a release.
-- Nothing is required, and nothing nags. The person may know better than we do.
+- Nothing nags. The person may know better than we do.
 - It sends nothing anywhere, installs nothing, and does not read notes.
 - Nobody's own records belong here. Try it only on a made-up vault.
 - `npm run build` and `npm run lint` have to pass. `main.js` is never committed.

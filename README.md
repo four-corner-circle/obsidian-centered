@@ -4,13 +4,28 @@ Writing and publishing from Obsidian takes more than one plugin, and finding out
 
 It is not in the community plugins yet.
 
+## What you need
+
+Git is what keeps your writing in step with your private repository. What to install for it depends on the device.
+
+### Computer
+
+Install [git](https://git-scm.com) in whatever way you like. It goes on the computer itself, and is not an Obsidian plugin.
+
+### iOS
+
+On an iPhone or iPad, use either of these:
+
+- [GitSync](https://github.com/ViscousPot/GitSync), free for one repository.
+- [Working Copy](https://workingcopy.app), free to download. Sending your changes back needs a paid unlock. [Obsidian's own help](https://help.obsidian.md/sync-notes) says how to set it up.
+
+### Android
+
+- [GitSync](https://github.com/ViscousPot/GitSync), free for one repository.
+
 ## Plugins we recommend
 
-Here are the plugins that we recommend to enhance this one. None of them is required, and you may know a better one.
-
-- [Git](https://community.obsidian.md/plugins/obsidian-git) saves what you write, and keeps it in step with your private repository.
-
-To see which ones you have, open **Settings → Centered**.
+There are none on the list yet. Each one we add will be here, and in **Settings → Centered**, which shows the ones you have.
 
 ## What it does not do
 
