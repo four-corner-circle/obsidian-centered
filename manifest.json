@@ -3,9 +3,8 @@
 	"name": "Centered",
 	"version": "0.1.0",
 	"minAppVersion": "1.13.0",
-	"description": "Show which plugins go with Centered for writing and publishing, and which of them are missing.",
+	"description": "Find the plugins that go well with Centered, and see which ones you have.",
 	"author": "Four-Corner Circle",
 	"authorUrl": "https://fourcornercircle.com",
-	"fundingUrl": "https://patreon.com/four_corner_circle",
 	"isDesktopOnly": true
 }

@@ -8,9 +8,11 @@
  */
 
 import { Plugin } from 'obsidian';
+import { RecommendedTab } from './recommended';
 
-/**
- * Centered for Obsidian. Obsidian makes one of these when the plugin is
- * turned on. It does nothing yet.
- */
-export default class CenteredPlugin extends Plugin {}
+/** Centered for Obsidian: a page in the settings with the plugins that go well with it. */
+export default class CenteredPlugin extends Plugin {
+	onload() {
+		this.addSettingTab(new RecommendedTab(this.app, this));
+	}
+}
