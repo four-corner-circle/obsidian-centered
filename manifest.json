@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
-	"version": "1.0.0",
-	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
-	"isDesktopOnly": false
+	"id": "centered",
+	"name": "Centered",
+	"version": "0.1.0",
+	"minAppVersion": "1.13.0",
+	"description": "Show which plugins go with Centered for writing and publishing, and which of them are missing.",
+	"author": "Four-Corner Circle",
+	"authorUrl": "https://fourcornercircle.com",
+	"fundingUrl": "https://patreon.com/four_corner_circle",
+	"isDesktopOnly": true
 }
