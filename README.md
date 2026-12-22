@@ -1,52 +1,30 @@
-# Centered for Obsidian
+[Centered](https://github.com/four-corner-circle/centered) keeps track of a person's life in plain text files, in a private copy of their own. Obsidian opens the same kind of files, so someone who likes to write in Obsidian can use the two together.
 
-[Centered](https://github.com/four-corner-circle/centered) keeps track of a
-person's life in plain text files, in a private copy of their own, with the
-help of an AI assistant. Obsidian opens the same kind of files, so someone who
-likes to write in Obsidian can use the two together.
+Writing and publishing from Obsidian takes more than one plugin, and finding out which ones is work. This plugin says which others go with Centered, shows which of them are missing, and opens the page where each can be installed.
 
-Writing and publishing from Obsidian takes more than one plugin, and finding
-out which ones is work. This plugin says which others go with Centered, shows
-which of them are missing, and opens the page where each can be installed.
+It is not in the community plugins yet.
 
-**It is not ready yet.** It builds and it loads, and so far it does nothing. It
-is not in Obsidian's community plugins.
+## Plugins we recommend
+
+Here are the plugins that we recommend to enhance this one. None of them is required, and you may know a better one.
+
+- [Git](https://community.obsidian.md/plugins/obsidian-git) saves what you write, and keeps it in step with your private repository.
+
+To see which ones you have, open **Settings → Centered**.
 
 ## What it does not do
 
-- **It installs nothing.** Obsidian does not let one plugin install another,
-  and which ones to use is yours to choose.
-- **It sends nothing anywhere.** It uses no network, needs no account, and
-  counts nothing.
-- **It does not read your notes.** It looks only at which plugins are in the
-  vault, and which of those are turned on.
+- It installs nothing. Which plugins to use is yours to choose.
+- It sends nothing anywhere, and needs no account.
+- It does not read your notes.
 
-You do not need this plugin to use Centered, and you do not need Obsidian
-either.
-
-## Building it
-
-With [Node.js](https://nodejs.org) 20 or later:
+## Developers
 
 ```bash
 npm ci
-npm run build
-npm run lint
+npm run dev      # build again with every change
+npm run build    # build for release
+npm run lint     # check against Obsidian's rules for plugins
 ```
 
-To try it, copy `main.js` and `manifest.json` into
-`.obsidian/plugins/centered/` in a vault made for testing, and turn it on under
-**Settings → Community plugins**. Test only with made-up notes, never with
-anyone's real records.
-
-## Where it comes from
-
-It is made by Four-Corner Circle, not by Obsidian. It began as a copy of
-Obsidian's [sample plugin](https://github.com/obsidianmd/obsidian-sample-plugin).
-
----
-
-© 2026 Four-Corner Circle. The code is licensed under the
-[Mozilla Public License 2.0](LICENSE). This page is licensed under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); no
-commercial use without permission.
+© 2026 Four-Corner Circle. The code is under the [Mozilla Public License 2.0](LICENSE), and this page under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

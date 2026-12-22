@@ -1,7 +1,7 @@
 {
 	"name": "obsidian-centered",
 	"version": "0.1.0",
-	"description": "Shows which Obsidian plugins go with Centered for writing and publishing, and which are missing",
+	"description": "Lists the Obsidian plugins that go well with Centered, and says which ones you have",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
