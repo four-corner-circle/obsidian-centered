@@ -1,4 +1,4 @@
-[Centered](https://github.com/four-corner-circle/centered) keeps track of a person's life in plain text files, in a private copy of their own. Obsidian opens the same kind of files, so someone who likes to write in Obsidian can use the two together.
+[Centered](https://centered.fourcornercircle.com) keeps track of a person's life in plain text files, in a private copy of their own. Obsidian opens the same kind of files, so someone who likes to write in Obsidian can use the two together.
 
 Writing and publishing from Obsidian takes more than one plugin, and finding out which ones is work. This plugin says which others go with Centered, shows which of them are missing, and opens the page where each can be installed.
 
