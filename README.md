@@ -6,11 +6,22 @@ It is not in the community plugins yet.
 
 ## What you need
 
-On a computer, you need [git](https://git-scm.com) installed, to keep your writing in step with your private repository. It is a program of its own, not an Obsidian plugin.
+Git is what keeps your writing in step with your private repository. What to install for it depends on the device.
 
-On an iPhone or iPad, [Working Copy](https://workingcopy.app) does the same job, and [Obsidian's own help](https://help.obsidian.md/sync-notes) says how to set it up. The app is free to download, and sending your changes back needs a paid unlock.
+### Computer
 
-On Android, [GitSync](https://github.com/ViscousPot/GitSync) does the same job, and is free for one repository.
+Install [git](https://git-scm.com) in whatever way you like. It goes on the computer itself, and is not an Obsidian plugin.
+
+### iOS
+
+On an iPhone or iPad, use either of these:
+
+- [GitSync](https://github.com/ViscousPot/GitSync), free for one repository.
+- [Working Copy](https://workingcopy.app), free to download. Sending your changes back needs a paid unlock. [Obsidian's own help](https://help.obsidian.md/sync-notes) says how to set it up.
+
+### Android
+
+- [GitSync](https://github.com/ViscousPot/GitSync), free for one repository.
 
 ## Plugins we recommend
 
