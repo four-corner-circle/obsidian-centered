@@ -8,11 +8,11 @@
  */
 
 import { Plugin } from 'obsidian';
-import { RecommendedTab } from './recommended';
+import { PluginsTab } from './plugins-tab';
 
 /** Centered for Obsidian: a page in the settings with the plugins that go well with it. */
 export default class CenteredPlugin extends Plugin {
 	onload() {
-		this.addSettingTab(new RecommendedTab(this.app, this));
+		this.addSettingTab(new PluginsTab(this.app, this));
 	}
 }

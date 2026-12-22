@@ -1,0 +1,14 @@
+{
+	"required": [],
+	"recommended": [
+		{
+			"id": "obsidian-git",
+			"name": "Git",
+			"for": "Saves what you write, and keeps it in step with your private repository. Use it on a computer only: its makers advise against it on a phone.",
+			"set": [
+				"Auto commit-and-sync interval (minutes): 10",
+				"Pull on startup: on"
+			]
+		}
+	]
+}
