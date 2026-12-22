@@ -55,13 +55,20 @@ export class PluginsTab extends PluginSettingTab {
 			return [
 				{
 					name: 'Plugins we recommend',
-					desc: 'None of these is required, and you may know a better one.',
+					desc: recommended.length
+						? 'None of these is required, and you may know a better one.'
+						: 'There are none on the list yet.',
 				},
 				...lines(recommended),
 			];
 		return [
 			{ type: 'group', heading: 'Required', items: lines(required) },
-			{ type: 'group', heading: 'Recommended', items: lines(recommended) },
+			{
+				type: 'group',
+				heading: 'Recommended',
+				items: lines(recommended),
+				visible: recommended.length > 0,
+			},
 		];
 	}
 

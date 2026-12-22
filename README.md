@@ -6,20 +6,7 @@ It is not in the community plugins yet.
 
 ## Plugins we recommend
 
-Here are the plugins that we recommend to enhance this one. None of them is required, and you may know a better one. To see which ones you have, open **Settings → Centered**.
-
-### [Git](https://community.obsidian.md/plugins/obsidian-git)
-
-Saves what you write, and keeps it in step with your private repository.
-
-In its settings, change two things and leave the rest as it is:
-
-- **Auto commit-and-sync interval (minutes)**: `10`
-- **Pull on startup**: on
-
-Signing in to the place your repository is kept is on [its own page](https://publish.obsidian.md/git-doc/Authentication).
-
-Use it on a computer only. Its makers advise against it on a phone. There, write through Centered itself, and it is in your vault the next time the two are brought in step.
+There are none on the list yet. Each one we add will be here, and in **Settings → Centered**, which shows the ones you have.
 
 ## What it does not do
 
