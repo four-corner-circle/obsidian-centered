@@ -13,6 +13,9 @@
 - It sends nothing anywhere, installs nothing, and does not read notes.
 - Nobody's own records belong here. Try it only on a made-up vault.
 - `npm run build` and `npm run lint` have to pass. `main.js` is never committed.
+- A change reaches `main` by pull request, as a merge commit, once the three
+  builds pass. `.github/rulesets/protect-main.json` holds the rules. GitHub
+  does not read it by itself: a maintainer imports it once, in the settings.
 - A release is a tag that is exactly the version in `manifest.json`.
 - Obsidian's [developer policies](https://docs.obsidian.md/Developer+policies)
   apply. The `id` in `manifest.json` never changes once it is released.
