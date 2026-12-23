@@ -37,11 +37,12 @@ interface KnowsPlugins {
 	};
 }
 
-/** Whether a plugin is in this vault, in Obsidian's own word for it, or nothing where it is not or cannot be told. */
+/** Whether a plugin is in this vault, in a word or two, or nothing where it cannot be told. */
 function standing(app: App, id: string): string {
 	const { manifests, enabledPlugins } =
 		(app as App & KnowsPlugins).plugins ?? {};
-	if (!manifests || !enabledPlugins || !(id in manifests)) return '';
+	if (!manifests || !enabledPlugins) return '';
+	if (!(id in manifests)) return 'Not installed';
 	return enabledPlugins.has(id) ? 'Installed' : 'Turned off';
 }
 
