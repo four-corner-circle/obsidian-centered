@@ -44,4 +44,6 @@ npm run build    # build for release
 npm run lint     # check against Obsidian's rules for plugins
 ```
 
+To try it in a vault, keep it in a folder named `centered`, after the plugin's id, inside the vault's `.obsidian/plugins`. Obsidian expects the folder's name to match the id.
+
 © 2026 Four-Corner Circle. The code is under the [Mozilla Public License 2.0](LICENSE), and this page under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
