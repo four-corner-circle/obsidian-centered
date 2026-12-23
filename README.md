@@ -12,6 +12,8 @@ Git is what keeps your writing in step with your private repository. What to ins
 
 Install [git](https://git-scm.com) in whatever way you like. It goes on the computer itself, and is not an Obsidian plugin.
 
+Turn on Obsidian's command line interface too, in **Settings → General → Command line interface**. It is required: Centered works with the app through it. It needs version 1.12.7 or later of Obsidian's installer, and [Obsidian's own help](https://help.obsidian.md/cli) says more.
+
 ### iOS
 
 On an iPhone or iPad, use either of these:
