@@ -1,4 +1,9 @@
-name: Draft a release
+name: Release
+
+# Builds the plugin for a new tag and puts `main.js` and `manifest.json` on its
+# release. A release made in GitHub's form, with a new tag, is there before
+# this runs, and gets the files. A tag pushed alone gets a draft to publish, as
+# in Obsidian's sample plugin.
 
 on:
     push:
@@ -14,6 +19,15 @@ jobs:
             attestations: write
         steps:
             - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+            # Obsidian looks for a release whose tag is the version exactly.
+            - name: Check that the tag is the version
+              run: |
+                  version="$(jq -r .version manifest.json)"
+                  if [ "$GITHUB_REF_NAME" != "$version" ]; then
+                      echo "::error::The tag is $GITHUB_REF_NAME, and manifest.json says $version. The tag has to be the version exactly, with no v before it."
+                      exit 1
+                  fi
 
             - name: Use Node.js
               uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -38,13 +52,16 @@ jobs:
                       main.js
                       ${{ steps.styles.outputs.exists == 'true' && 'styles.css' || '' }}
 
-            - name: Create release
+            - name: Add the files to the release
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
               run: |
-                  tag="${GITHUB_REF#refs/tags/}"
+                  tag="$GITHUB_REF_NAME"
+                  files=(main.js manifest.json)
+                  if [ -f styles.css ]; then files+=(styles.css); fi
 
-                  gh release create "$tag" \
-                    --title="$tag" \
-                    --draft \
-                    main.js manifest.json ${{ steps.styles.outputs.exists == 'true' && 'styles.css' || '' }}
+                  if gh release view "$tag" > /dev/null 2>&1; then
+                      gh release upload "$tag" "${files[@]}" --clobber
+                  else
+                      gh release create "$tag" --title="$tag" --draft "${files[@]}"
+                  fi
