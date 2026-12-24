@@ -21,8 +21,11 @@
 - The page at obsidian-centered.fourcornercircle.com is the README, built by
   `.github/workflows/pages.yml` with the script that builds Centered's own
   site. Its look is Centered's, and changes there.
-- A release is a tag that is exactly the version in `manifest.json`. No tag is
-  moved or deleted, except by an owner of the organization:
+- A release is a tag that is exactly the version in `manifest.json`, with no
+  "v". Make it in GitHub's form with a new tag, or push the tag alone:
+  `.github/workflows/release.yml` builds the plugin and puts `main.js` and
+  `manifest.json` on the release, and stops at a tag that is not the version.
+- No tag is moved or deleted, except by an owner of the organization:
   `.github/rulesets/protect-tags.json` holds that rule, imported the same way.
 - Obsidian's [developer policies](https://docs.obsidian.md/Developer+policies)
   apply. The `id` in `manifest.json` never changes once it is released.
