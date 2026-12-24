@@ -16,9 +16,13 @@
 - A change reaches `main` by pull request, as a merge commit, once the three
   builds pass. `.github/rulesets/protect-main.json` holds the rules. GitHub
   does not read it by itself: a maintainer imports it once, in the settings.
+- The workflows pin each action to an exact commit. `.github/dependabot.yml`
+  has Dependabot open one pull request a month when any has a newer version.
 - The page at obsidian-centered.fourcornercircle.com is the README, built by
   `.github/workflows/pages.yml` with the script that builds Centered's own
   site. Its look is Centered's, and changes there.
-- A release is a tag that is exactly the version in `manifest.json`.
+- A release is a tag that is exactly the version in `manifest.json`. No tag is
+  moved or deleted, except by an owner of the organization:
+  `.github/rulesets/protect-tags.json` holds that rule, imported the same way.
 - Obsidian's [developer policies](https://docs.obsidian.md/Developer+policies)
   apply. The `id` in `manifest.json` never changes once it is released.
