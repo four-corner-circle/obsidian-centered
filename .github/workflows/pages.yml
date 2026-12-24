@@ -42,7 +42,7 @@ jobs:
               run: |
                   "$RUNNER_TEMP/tools/bin/python" centered/scripts/build_pages.py --source . --out _site --fonts \
                       --repo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
-                      --name "Centered for Obsidian" \
+                      --name "4C² Centered for Obsidian" \
                       --description "$(jq -r .description manifest.json)" \
                       --nav "Centered=https://centered.fourcornercircle.com"
             - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
