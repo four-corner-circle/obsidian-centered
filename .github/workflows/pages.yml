@@ -1,0 +1,66 @@
+# Builds the page at obsidian-centered.fourcornercircle.com from README.md on
+# every push to main, and publishes it. The look is Centered's: the script
+# that builds Centered's own site builds this one too, as it is on Centered's
+# main branch, so the two stay alike. The HTML is built here each time and
+# never committed.
+
+name: Pages
+
+on:
+    push:
+        branches: [main]
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+concurrency:
+    group: pages
+    cancel-in-progress: true
+
+jobs:
+    build:
+        name: Build the site
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  persist-credentials: false
+            - name: Fetch Centered's script and logo
+              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  repository: four-corner-circle/centered
+                  path: centered
+                  persist-credentials: false
+            - name: Install what builds the site
+              run: |
+                  python3 -m venv "$RUNNER_TEMP/tools"
+                  "$RUNNER_TEMP/tools/bin/pip" install --quiet markdown-it-py==4.4.0 mdit-py-plugins==0.8.0
+            # The name and the menu are this page's own. The description is the one in manifest.json.
+            - name: Build
+              run: |
+                  "$RUNNER_TEMP/tools/bin/python" centered/scripts/build_pages.py --source . --out _site --fonts \
+                      --repo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+                      --name "Centered for Obsidian" \
+                      --description "$(jq -r .description manifest.json)" \
+                      --nav "Centered=https://centered.fourcornercircle.com"
+            - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+            - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+              with:
+                  path: _site
+
+    deploy:
+        name: Publish the site
+        needs: build
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        permissions:
+            pages: write
+            id-token: write
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+        steps:
+            - id: deployment
+              uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
