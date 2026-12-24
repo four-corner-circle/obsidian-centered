@@ -16,6 +16,9 @@
 - A change reaches `main` by pull request, as a merge commit, once the three
   builds pass. `.github/rulesets/protect-main.json` holds the rules. GitHub
   does not read it by itself: a maintainer imports it once, in the settings.
+- The page at obsidian-centered.fourcornercircle.com is the README, built by
+  `.github/workflows/pages.yml` with the script that builds Centered's own
+  site. Its look is Centered's, and changes there.
 - A release is a tag that is exactly the version in `manifest.json`.
 - Obsidian's [developer policies](https://docs.obsidian.md/Developer+policies)
   apply. The `id` in `manifest.json` never changes once it is released.
