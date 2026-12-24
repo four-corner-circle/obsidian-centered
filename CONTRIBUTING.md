@@ -8,6 +8,10 @@ Open an [issue](https://github.com/four-corner-circle/obsidian-centered/issues).
 
 A plugin you would like to see on the list is an idea too. Say what it is for, and why it goes well with Centered.
 
+## A question
+
+Ask in [Discussions](https://github.com/four-corner-circle/obsidian-centered/discussions). It is also the place to talk an idea over first: when the idea is ready, open an issue for it. Discussions is public too, so leave out anything private.
+
 ## A change
 
 ```bash
