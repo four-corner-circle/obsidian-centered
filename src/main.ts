@@ -10,7 +10,7 @@
 import { Plugin } from 'obsidian';
 import { PluginsTab } from './plugins-tab';
 
-/** Centered for Obsidian: a page in the settings with the plugins that go well with it. */
+/** 4C² Centered for Obsidian: a page in the settings with the plugins that go well with it. */
 export default class CenteredPlugin extends Plugin {
 	onload() {
 		this.addSettingTab(new PluginsTab(this.app, this));
