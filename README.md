@@ -4,6 +4,8 @@ Writing and publishing from Obsidian takes more than one plugin, and finding out
 
 It is not in the community plugins yet. Until it is, you can add it by hand. Take `main.js` and `manifest.json` from the newest [release](https://github.com/four-corner-circle/obsidian-centered/releases) and put them in a folder named `centered` inside your vault's `.obsidian/plugins`. Then turn the plugin on in **Settings → Community plugins**.
 
+[The timeline](https://github.com/orgs/four-corner-circle/projects/1) shows where this plugin and Centered are going: only the big things, each under Open, Started or Done. It is a plan, which can change, and not a promise.
+
 ## What you need
 
 Git is what keeps your writing in step with your private repository. What to install for it depends on the device.
