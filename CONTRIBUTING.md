@@ -26,11 +26,11 @@ Then open a pull request that does one thing, and say in a line or two what it c
 
 ## The terms
 
-Sending an issue, a comment or a pull request here says you agree to Centered's [contributor agreement](https://centered.fourcornercircle.com/docs/contributor-agreement.html): it is your own work, or work you have the right to send, it is given freely, and Four-Corner Circle may license it commercially as well as openly. There is nothing to tick.
+Sending an issue, a comment or a pull request here says you agree to Centered's [contributor agreement](https://centered.fourcornercircle.com/docs/contributor-agreement.html): it is your own work, or work you have the right to send, it is given freely, and 4C² may license it commercially as well as openly. There is nothing to tick.
 
 ## How we treat each other
 
-Everyone who takes part follows Four-Corner Circle's [code of conduct](https://github.com/four-corner-circle/.github/blob/main/CODE_OF_CONDUCT.md).
+Everyone who takes part follows 4C²'s [code of conduct](https://github.com/four-corner-circle/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## A security fault
 
