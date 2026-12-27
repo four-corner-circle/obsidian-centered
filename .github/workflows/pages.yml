@@ -1,4 +1,4 @@
-# Builds the page at obsidian-centered.fourcornercircle.com from README.md on
+# Builds the page at obsidian-centered.fourcornercircle.com from docs/index.md on
 # every push to main, and publishes it. The look is Centered's: the script
 # that builds Centered's own site builds this one too, as it is on Centered's
 # main branch, so the two stay alike. The HTML is built here each time and

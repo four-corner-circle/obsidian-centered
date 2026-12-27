@@ -7,8 +7,8 @@
   it. That section shows by itself once something is in it.
 - What to set in another plugin is kept to the few things that matter, in the
   words that plugin uses. Everything else is in its own pages: link to them.
-- Say nothing about AI outside this page: not in the README, the settings page,
-  the comments in the code or the notes of a release.
+- Say nothing about AI outside this page: not in the README, the site, the
+  settings page, the comments in the code or the notes of a release.
 - Nothing nags. The person may know better than we do.
 - It sends nothing anywhere, installs nothing, and does not read notes.
 - Nobody's own records belong here. Try it only on a made-up vault.
@@ -18,7 +18,8 @@
   does not read it by itself: a maintainer imports it once, in the settings.
 - The workflows pin each action to an exact commit. `.github/dependabot.yml`
   has Dependabot open one pull request a month when any has a newer version.
-- The page at obsidian-centered.fourcornercircle.com is the README, built by
+- The page at obsidian-centered.fourcornercircle.com is `docs/index.md`, for
+  the people who use the plugin. The README has the rest. The page is built by
   `.github/workflows/pages.yml` with the script that builds Centered's own
   site. Its look is Centered's, and changes there.
 - A release is a tag that is exactly the version in `manifest.json`, with no
