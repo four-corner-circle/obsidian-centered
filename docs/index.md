@@ -1,6 +1,6 @@
 # 4C² Centered for Obsidian
 
-[4C² Centered](https://centered.fourcornercircle.com) keeps track of your life in plain text files that stay yours. This plugin is for you if you would like to use them in Obsidian.
+[4C² Centered](https://centered.fourcornercircle.com) keeps track of your life in plain text files that stay yours. This plugin is for you if you use Centered and write in Obsidian.
 
 Writing and publishing from Obsidian takes more than one plugin, and finding out which ones is work. This one does the finding out:
 
@@ -12,7 +12,7 @@ Which ones to use is yours to choose. There are none on the list yet. They will 
 
 ## Add it to Obsidian
 
-It is not in the community plugins yet. Until it is, you can add it by hand:
+It is not in the community plugins yet. Until it is, you can add it by hand. It needs Obsidian 1.13.0 or later:
 
 1. Download `main.js` and `manifest.json` from the newest [release](https://github.com/four-corner-circle/obsidian-centered/releases).
 2. In your vault's `.obsidian` folder, open `plugins`, or make it if it is not there. Make a folder in it named `centered`, and put both files in that.
