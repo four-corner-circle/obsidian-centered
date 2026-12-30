@@ -6,7 +6,7 @@ Thank you for helping with this plugin. It is small on purpose, so a small chang
 
 Open an [issue](https://github.com/four-corner-circle/obsidian-centered/issues). Say what you did, what happened and what you expected, with your version of Obsidian and the kind of device. An issue is public, so leave out anything private, such as what your notes say.
 
-A plugin you would like to see on the list is an idea too. Say what it is for, and why it goes well with Centered.
+A plugin you would like to see on the list is an idea too. Say what it is for, and why it goes well with 4C² Centered.
 
 ## A question
 
