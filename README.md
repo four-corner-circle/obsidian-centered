@@ -1,6 +1,6 @@
 [4C² Centered for Obsidian](https://obsidian-centered.fourcornercircle.com) keeps track of a person's life in plain text files, in a private Obsidian vault.
 
-Writing and publishing from Obsidian takes more than one plugin, and finding out which ones is work. This plugin says which others go with Centered, shows which of them are missing, and opens the page where each can be installed.
+Writing and publishing from Obsidian takes more than one plugin, and finding out which ones is work. This plugin says which others go with 4C² Centered, shows which of them are missing, and opens the page where each can be installed.
 
 It is not in the community plugins yet. Until it is, you can add it by hand. Take `main.js` and `manifest.json` from the newest [release](https://github.com/four-corner-circle/obsidian-centered/releases) and put them in a folder named `centered` inside your vault's `.obsidian/plugins`. Then turn the plugin on in **Settings → Community plugins**.
 

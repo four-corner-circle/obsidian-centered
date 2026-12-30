@@ -2,7 +2,7 @@
 
 - Keep it small, and keep these pages short.
 - The list is in `plugins.json`. The README shows the same one. The plugins on
-  it are the ones Centered's own Obsidian skill knows how to work with.
+  it are the ones 4C² Centered's own Obsidian skill knows how to work with.
 - A plugin is `required` only when Centered cannot be used in Obsidian without
   it. That section shows by itself once something is in it.
 - What to set in another plugin is kept to the few things that matter, in the
@@ -22,8 +22,9 @@
   the people who use the plugin. The README has the rest. The page is built by
   `.github/workflows/pages.yml` with the script that builds Centered's own
   site. Its look is Centered's, and changes there.
-- A release is a tag that is exactly the version in `manifest.json`, with no
-  "v". Make it in GitHub's form with a new tag, or push the tag alone:
+- A release's tag is exactly the version in `manifest.json`, with no "v". Its
+  name and its notes say it with the "v": v0.1.0. Make it in GitHub's form
+  with a new tag, or push the tag alone:
   `.github/workflows/release.yml` builds the plugin and puts `main.js` and
   `manifest.json` on the release, and stops at a tag that is not the version.
 - No tag is moved or deleted, except by an owner of the organization:
