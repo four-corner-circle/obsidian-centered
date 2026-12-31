@@ -1,10 +1,10 @@
 # 4C² Centered for Obsidian
 
-[4C² Centered](https://centered.fourcornercircle.com) keeps track of your life in plain text files that stay yours. This plugin is for you if you use Centered and write in Obsidian.
+[4C² Centered](https://centered.fourcornercircle.com) keeps track of your life in plain text files that stay yours. This plugin is for you if you use 4C² Centered and write in Obsidian.
 
 Writing and publishing from Obsidian takes more than one plugin, and finding out which ones is work. This one does the finding out:
 
-- It says which other plugins go well with Centered.
+- It says which other plugins go well with 4C² Centered.
 - It shows which of them you have.
 - It opens the page where each one can be installed.
 
@@ -28,6 +28,6 @@ You also need a way to keep your vault in step with your private repository. [Wh
 
 ## Help
 
-Something not working, or an idea? Open an [issue](https://github.com/four-corner-circle/obsidian-centered/issues), or read [how to contribute](../CONTRIBUTING.md). [The timeline](https://github.com/orgs/four-corner-circle/projects/1) shows where the plugin and Centered are going.
+Something not working, or an idea? Open an [issue](https://github.com/four-corner-circle/obsidian-centered/issues), or read [how to contribute](../CONTRIBUTING.md). [The timeline](https://github.com/orgs/four-corner-circle/projects/1) shows where the plugin and 4C² Centered are going.
 
 © 2026 4C². This page is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

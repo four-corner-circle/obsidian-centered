@@ -4,7 +4,7 @@ Writing and publishing from Obsidian takes more than one plugin, and finding out
 
 It is not in the community plugins yet. Until it is, you can add it by hand. It needs Obsidian 1.13.0 or later. Take `main.js` and `manifest.json` from the newest [release](https://github.com/four-corner-circle/obsidian-centered/releases) and put them in a folder named `centered` inside your vault's `.obsidian/plugins`. Then turn the plugin on in **Settings → Community plugins**.
 
-[The timeline](https://github.com/orgs/four-corner-circle/projects/1) shows where this plugin and Centered are going: only the big things, each under Open, Started or Done. It is a plan, which can change, and not a promise.
+[The timeline](https://github.com/orgs/four-corner-circle/projects/1) shows where this plugin and 4C² Centered are going: only the big things, each under Open, Started or Done. It is a plan, which can change, and not a promise.
 
 ## What you need
 
@@ -14,7 +14,7 @@ Git is what keeps your writing in step with your private repository. What to ins
 
 Install [git](https://git-scm.com) in whatever way you like. It goes on the computer itself, and is not an Obsidian plugin.
 
-Turn on Obsidian's command line interface too, in **Settings → General → Command line interface**. Centered needs it for what it does in the app itself: opening a page on your screen, searching, and moving a page so that its links hold. Writing works without it. It needs version 1.12.7 or later of Obsidian's installer, and [Obsidian's own help](https://help.obsidian.md/cli) says more.
+Turn on Obsidian's command line interface too, in **Settings → General → Command line interface**. 4C² Centered needs it for what it does in the app itself: opening a page on your screen, searching, and moving a page so that its links hold. Writing works without it. It needs version 1.12.7 or later of Obsidian's installer, and [Obsidian's own help](https://help.obsidian.md/cli) says more.
 
 ### iOS
 
