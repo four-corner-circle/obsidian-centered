@@ -26,7 +26,7 @@ Then open a pull request that does one thing, and say in a line or two what it c
 
 ## The terms
 
-Sending an issue, a comment or a pull request here says you agree to 4C² Centered's [contributor agreement](https://centered.fourcornercircle.com/docs/contributor-agreement.html): it is your own work, or work you have the right to send, it is given freely, and 4C² may license it commercially as well as openly. There is nothing to tick.
+What you offer here falls under 4C² Centered's [contributor agreement](https://centered.fourcornercircle.com/docs/contributor-agreement.html): it is your own work, or work you have the right to send, it is given freely, and 4C² may license it commercially as well as openly. We ask you in a comment whether you agree, before anything of yours is merged. An issue or a comment is not under it.
 
 ## How we treat each other
 
